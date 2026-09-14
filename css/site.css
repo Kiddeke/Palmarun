@@ -572,3 +572,28 @@ main.page p, main.page li {
 main.page ul { padding-left: 22px; margin-bottom: 12px; }
 
 main.page strong { color: var(--text); font-weight: 600; }
+
+/* ---------- Real screenshots (the phone bezel above now frames a live
+   capture; the strip shows the app as shipped) ---------- */
+
+.hero-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 34px;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 16px;
+}
+
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  border: 6px solid var(--palm-deep);
+  box-shadow: 0 16px 40px rgba(18, 41, 31, 0.25);
+}
