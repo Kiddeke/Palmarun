@@ -597,3 +597,24 @@ main.page strong { color: var(--text); font-weight: 600; }
   border: 6px solid var(--palm-deep);
   box-shadow: 0 16px 40px rgba(18, 41, 31, 0.25);
 }
+
+/* ---------- Official store badges ----------
+   Apple's SVG is edge-to-edge; Google's PNG carries ~1/6 transparent
+   padding on every side, so it renders half again as tall to match. */
+
+.store-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.store-badges img {
+  display: block;
+  width: auto;
+}
+
+.badge-appstore { height: 52px; }
+.badge-play { height: 78px; margin: -8px; }
+
+.badges-center { justify-content: center; margin: 6px 0 14px; }
