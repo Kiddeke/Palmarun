@@ -1,22 +1,13 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#235640"/>
-      <stop offset="1" stop-color="#12291F"/>
+    <linearGradient id="teal" x1="35%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0" stop-color="#154C4D"/>
+      <stop offset="1" stop-color="#0B2E30"/>
     </linearGradient>
   </defs>
-  <rect width="1024" height="1024" fill="url(#bg)"/>
-  <!-- Stride Frond, centered and scaled: original viewBox region ~(40..175, 45..175), center ~ (108,110) -->
-  <g transform="translate(512,532) scale(4.6) translate(-108,-112)">
-    <g stroke="#F3EDDF" stroke-width="10" stroke-linecap="round" fill="none">
-      <path d="M 96 168 Q 74 148 62 132"/>
-      <path d="M 96 168 Q 72 134 60 106"/>
-      <path d="M 96 168 Q 76 122 74 84"/>
-      <path d="M 96 168 Q 86 112 96 62"/>
-      <path d="M 96 168 Q 102 108 124 56"/>
-      <path d="M 96 168 Q 116 116 150 74"/>
-      <path d="M 96 168 Q 126 130 164 104"/>
-    </g>
-    <circle cx="96" cy="168" r="8" fill="#C29A45"/>
+  <rect width="1024" height="1024" fill="url(#teal)"/>
+  <g transform="translate(512,512) scale(3.1) translate(-100,-100)" fill="none">
+    <path d="M 78 12 A 90 90 0 1 0 122 12" stroke="#FFBB80" stroke-width="12" stroke-linecap="round"/>
+    <path fill="#FFBB80" d="M 95 156 L 96 95 C 91 79 94 63 100 51 C 106 63 109 79 104 95 L 105 156 A 5 5 0 0 1 95 156 Z M 100 119 C 82 109 70 91 69 71 C 86 80 94 97 100 119 Z M 100 119 C 106 97 114 80 131 71 C 130 91 118 109 100 119 Z M 100 146 C 78 141 60 124 54 104 C 76 112 88 127 100 146 Z M 100 146 C 112 127 124 112 146 104 C 140 124 122 141 100 146 Z"/>
   </g>
 </svg>
